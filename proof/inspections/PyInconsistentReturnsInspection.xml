@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/proof/test_practice.py</file>
+  <line>29</line>
+  <module>LastFlex</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/proof/test_practice.py" />
+  <problem_class id="PyInconsistentReturnsInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Inconsistent return statements</problem_class>
+  <description>Missing return statement on some paths</description>
+  <highlighted_element>for size in range(len(picks) + 1):</highlighted_element>
+  <language>Python</language>
+  <offset>8</offset>
+  <length>34</length>
+</problem>
+</problems>

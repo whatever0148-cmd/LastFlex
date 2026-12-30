@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/proof/test_practice.py</file>
+  <line>28</line>
+  <module>LastFlex</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/proof/test_practice.py" />
+  <problem_class id="PyShadowingNamesInspection" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Shadowing names from outer scopes</problem_class>
+  <description>Shadows name 'teams' from outer scope</description>
+  <highlighted_element>teams</highlighted_element>
+  <language>Python</language>
+  <offset>17</offset>
+  <length>5</length>
+</problem>
+</problems>
