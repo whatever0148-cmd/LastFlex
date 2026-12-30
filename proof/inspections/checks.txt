@@ -1,0 +1,24 @@
+Last Flex / JetBrains command line development
+Selected output below. Local machine paths and runner metadata omitted.
+PyCharm 2025.2.6.5, build PC-252.28539.186 Formatter
+Before correcting the fixture check
+AssertionError: ValueError not raised
+Ran 3 tests in 0.147s
+FAILED (failures=1)
+After correcting the fixture check
+Ran 3 tests in 0.118s
+OK
+Lineup checks
+Ran 6 tests in 0.001s
+OK
+Final inspection
+Inspecting with the 'Last Flex checks' profile
+Analyzing code in …/proof/probe.cjs
+Analyzing code in …/proof/profile.xml
+Analyzing code in …/proof/results.json
+Analyzing code in …/proof/test_practice.py
+Analyzing code in …/proof/audit.py
+Analyzing code in …/proof/test_audit.py
+Done.
+Inspection report files
+SpellCheckingInspection.xml
