@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last Flex · Cloud9 draft rehearsal</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script>
+<script defer src="series.js"></script>
+<script defer src="practice.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="line">
+<strong><svg width="39" height="24" viewBox="0 0 39 24" aria-hidden="true"><path fill="#0084bf" d="M0 24 12 0H23L11 24ZM16 24 28 0H39L27 24Z"/></svg>Last Flex</strong>
+<span>Cloud9 coaching rehearsal · Fictional pools</span><button id="reset">Reset example</button>
+</div></header>
+<main>
+<div class="line intro"><h1 id="title" tabindex="-1"></h1><div id="steps" aria-label="Series progress"></div></div>
+<p id="lead"></p>
+<div id="workspace">
+<div id="draftStatus" role="status" aria-atomic="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></div>
+<div class="board">
+<article>
+<div class="line"><h2>Role pools</h2><small id="count"></small></div>
+<p>Tap a pick to ban or restore it everywhere. Blue marks your lineup.</p>
+<div id="board"></div>
+<details id="editor"><summary>Edit pools and current bans</summary>
+<p>Separate names with commas. Leave a role blank for an empty pool.</p>
+<form id="edit"><div id="fields"></div><p role="alert" id="error"></p><button>Apply changes</button></form>
+</details>
+</article>
+<aside id="readout"></aside>
+</div>
+<section id="current">
+<div class="line"><h2 id="game"></h2><button id="example">Fill example opponents</button></div>
+<p>Choose one pick per role. Locking removes all ten picks from both teams for the rest of the series. Bans expire.</p>
+<div id="teams"></div>
+<div class="line finish"><div id="preview" role="status"></div><button class="primary" id="lock"></button></div>
+</section>
+<section>
+<div class="line"><h2>Practice plan</h2><a href="replay.html" target="_blank" rel="noopener" style="color:#006b9f;font-weight:650">Replay the 2025 First Stand final ↗</a></div>
+<details><summary>Which reserve covers more bans?</summary><div id="practice"></div></details>
+</section>
+</div>
+<section>
+<div class="line"><h2 id="log"></h2><button id="undo">Undo last game</button></div>
+<div id="history"></div>
+</section>
+<footer>Fearless Draft · League of Legends<br>Last Flex checks all 31 role groups for the fewest removals that break coverage. The coach verifies champion names and player proficiency. Draft order, matchups and synergy are outside this model. Changes last until reload.<p>Last Flex isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p></footer>
+</main>
+</body></html>

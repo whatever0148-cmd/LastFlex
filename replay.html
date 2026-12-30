@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Stand 2025 final · Last Flex</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="series.js"></script>
+<script defer src="replay.js"></script>
+<style>
+a{color:var(--blue);text-underline-offset:3px}
+#games{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:0 0 14px}
+#games button{min-height:46px;padding:8px 2px}
+#games [aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:11px 3px;border-top:1px solid var(--line)}
+thead th,article tbody th{font-size:14px;color:#486170}
+article table{table-layout:fixed}
+article th:first-child{width:25%}
+article td{font-weight:650}
+td span{display:block;color:#864100;font-size:13px;font-weight:500}
+mark{background:#ffdb98;color:var(--ink);padding:1px 4px}
+aside td,aside th{border-color:#385365}
+aside thead th{color:#c4d9e8}
+aside td,aside th:not(:first-child){text-align:right}
+aside td{font-weight:750;color:var(--ice)}
+aside tr:last-child td,aside h3{color:#ffce80}
+h3{font-size:16px;margin:22px 0 6px}
+section b{color:var(--blue)}
+section p:last-child{margin-bottom:0}
+@media(max-width:850px){aside{order:0}}
+@media(max-width:480px){table{font-size:14px}td,th{padding:9px 1px}article tbody th{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="line"><strong>Last Flex</strong><a href="index.html">Back to rehearsal</a></div></header>
+<main>
+<h1 class="intro">First Stand 2025 final</h1>
+<p id="lead">Hanwha Life Esports 3 : 1 Karmine Corp · 16 March 2025<br>Replay all 40 role assignments under Full Fearless Draft.</p>
+<div id="games" role="group" aria-label="Select game">
+<button>Game 1</button><button>Game 2</button><button>Game 3</button><button>Game 4</button>
+</div>
+<div id="view" aria-live="polite"><noscript>Enable JavaScript to replay the series.</noscript></div>
+<footer>Historical legality check using recorded assignments in role order.
+<p><a href="https://lolesports.com/en-AU/news/fst-2025-primer">Riot rules</a> ·
+<a href="https://gol.gg/game/stats/64957/page-summary/">Series record</a> ·
+<a href="https://www.reddit.com/r/leagueoflegends/comments/1jcjf5r/hanwha_life_esports_vs_karmine_corp_first_stand/">Public scoreboard and bans</a></p><p>Last Flex isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p></footer>
+</main>
+</body>
+</html>
