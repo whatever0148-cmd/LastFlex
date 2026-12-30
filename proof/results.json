@@ -1,0 +1,65 @@
+{
+  "cases": 11628,
+  "counts": {
+    "already_broken": 3930,
+    "one_ban_fragile": 6402,
+    "robust_to_one": 1296
+  },
+  "examples": {
+    "already_broken": {
+      "bans": 0,
+      "cut": [],
+      "lineup": null,
+      "pools": [
+        "AB",
+        "AB",
+        "AB",
+        "AB",
+        "AB"
+      ]
+    },
+    "one_ban_fragile": {
+      "bans": 1,
+      "cut": [
+        "A"
+      ],
+      "lineup": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "pools": [
+        "AB",
+        "AB",
+        "AC",
+        "AD",
+        "AE"
+      ]
+    },
+    "robust_to_one": {
+      "bans": 2,
+      "cut": [
+        "A",
+        "B"
+      ],
+      "lineup": [
+        "A",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "pools": [
+        "AB",
+        "AC",
+        "AD",
+        "AE",
+        "AF"
+      ]
+    }
+  },
+  "single_checks": 69768,
+  "status": "PASS"
+}
